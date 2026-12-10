@@ -2,36 +2,32 @@
 const mobileMenu = document.querySelector('.mobile-menu');
 const navLinks = document.querySelector('.nav-links');
 
-if (mobileMenu) {
+if (mobileMenu && navLinks) {
   mobileMenu.addEventListener('click', () => {
-    navLinks.classList.toggle('active');
+    const open = navLinks.classList.toggle('active');
+    mobileMenu.setAttribute('aria-expanded', String(open));
+  });
+  navLinks.querySelectorAll('a').forEach((link) => {
+    link.addEventListener('click', () => {
+      navLinks.classList.remove('active');
+      mobileMenu.setAttribute('aria-expanded', 'false');
+    });
   });
 }
 
-// Close mobile menu on link click
-document.querySelectorAll('.nav-links a').forEach(link => {
-  link.addEventListener('click', () => {
-    navLinks.classList.remove('active');
-  });
-});
-
-// Simple active state on scroll (optional enhancement)
+// Mark the current section in the nav
 const sections = document.querySelectorAll('section[id]');
 const navItems = document.querySelectorAll('.nav-links a');
 
-window.addEventListener('scroll', () => {
+function markActiveSection() {
   let current = '';
-  sections.forEach(section => {
-    const sectionTop = section.offsetTop - 100;
-    if (scrollY >= sectionTop) {
-      current = section.getAttribute('id');
-    }
+  sections.forEach((section) => {
+    if (window.scrollY >= section.offsetTop - 120) current = section.id;
   });
+  navItems.forEach((item) => {
+    item.classList.toggle('active', item.getAttribute('href') === '#' + current);
+  });
+}
 
-  navItems.forEach(item => {
-    item.classList.remove('active');
-    if (item.getAttribute('href') === `#${current}`) {
-      item.classList.add('active');
-    }
-  });
-});
+window.addEventListener('scroll', markActiveSection, { passive: true });
+markActiveSection();

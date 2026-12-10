@@ -4,169 +4,258 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Arnold Morales | Full-Stack & AI Engineer</title>
+  <meta name="description" content="Arnold Morales, full-stack engineer and AI application developer in Las Vegas. Selected work: restaurant operations, a service-business CRM with an AI receptionist, and an e-commerce sync.">
   <link rel="stylesheet" href="styles.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
 </head>
 <body>
-  <nav class="navbar">
+  <a class="skip" href="#work">Skip to work</a>
+  <nav class="navbar" aria-label="Primary">
     <div class="nav-container">
-      <a href="#" class="logo">AM</a>
-      <ul class="nav-links">
+      <a href="#top" class="logo" aria-label="Arnold Morales, top of page">AM</a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#work">Work</a></li>
+        <li><a href="#earlier">Earlier</a></li>
         <li><a href="#about">About</a></li>
         <li><a href="#skills">Skills</a></li>
-        <li><a href="#projects">Projects</a></li>
         <li><a href="#experience">Experience</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
-      <button class="mobile-menu" aria-label="Menu">☰</button>
+      <button class="mobile-menu" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">Menu</button>
     </div>
   </nav>
 
-  <header class="hero">
-    <div class="hero-content">
-      <p class="eyebrow">Full-Stack Engineer · AI Application Developer</p>
-      <h1>Arnold Morales</h1>
-      <p class="tagline">I build practical AI systems and full-stack products that solve real problems.</p>
-      <div class="hero-cta">
-        <a href="#projects" class="btn primary">View Work</a>
-        <a href="#contact" class="btn secondary">Get in Touch</a>
+  <header class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div class="hero-main">
+        <p class="eyebrow">Full-Stack Engineer · AI Application Developer</p>
+        <h1>Arnold Morales</h1>
+        <p class="tagline">I build practical AI systems and full-stack products that solve real problems.</p>
+        <div class="hero-cta">
+          <a href="#work" class="btn primary">View work</a>
+          <a href="#contact" class="btn secondary">Get in touch</a>
+        </div>
       </div>
+      <dl class="hero-meta">
+        <div><dt>Based in</dt><dd>Las Vegas</dd></div>
+        <div><dt>Works in</dt><dd>Python, TypeScript</dd></div>
+        <div><dt>Selected work</dt><dd>Three projects in progress</dd></div>
+      </dl>
     </div>
   </header>
 
   <main>
+    <section id="work" class="section">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="kicker">Selected work</p>
+          <h2>Three projects in progress</h2>
+          <p class="lede">Each one starts from a business problem and ends in working software. Status is stated plainly on every entry: none of these is a finished, deployed product yet.</p>
+        </header>
+
+        <!-- PR-1 -->
+        <article class="case" id="pr-1">
+          <div class="case-id">
+            <span class="num">PR-1</span>
+            <span class="status"><i class="dot"></i>In progress</span>
+          </div>
+          <div class="case-body">
+            <h3>Restaurant Operations</h3>
+            <p class="case-sub">Shift operations and online ordering for an independent restaurant</p>
+            <div class="case-text">
+              <div>
+                <h4>Problem</h4>
+                <p>During a shift, the owner, the manager on duty and the staff do not share one live view of what is sold out, what prep and side work is done, and what happened last shift. That information sits on paper, a whiteboard, group texts and memory, so it arrives late and is lost at shift change.</p>
+              </div>
+              <div>
+                <h4>What it is meant to do</h4>
+                <p>One shared, role-aware record of the shift that updates for everyone at once: sold-out items, tasks and shift notes, with an admin panel behind it. A customer-facing ordering page for pickup sits on the same system, and orders flow into the restaurant's Square point of sale.</p>
+              </div>
+              <div>
+                <h4>Where it stands</h4>
+                <p>Scope, roles and architecture are decided and written down. The application is in development and is not deployed. The project is a concept scenario for an independent restaurant, not a client engagement.</p>
+              </div>
+            </div>
+            <ul class="scope" aria-label="Planned scope">
+              <li>Sign-in with owner, manager and staff roles, enforced on the server</li>
+              <li>Live shift board over WebSockets, target under one second</li>
+              <li>Admin panel for users, roles, task templates and integration status</li>
+              <li>Square catalog import</li>
+              <li>Pickup ordering with guest checkout, pay online or at pickup</li>
+              <li>Pacing cap on items per 15-minute slot</li>
+            </ul>
+          </div>
+          <dl class="facts">
+            <div><dt>Status</dt><dd>In progress, not deployed</dd></div>
+            <div><dt>Type</dt><dd>Full-stack internal tool with customer ordering</dd></div>
+            <div><dt>Stack</dt><dd class="chips"><span>FastAPI</span><span>PostgreSQL</span><span>WebSockets</span><span>Square API</span></dd></div>
+            <div><dt>Frontend</dt><dd>Next.js and TypeScript (proposed)</dd></div>
+            <div><dt>Interface</dt><dd>Blue and white, seeded with food photos</dd></div>
+            <div><dt>Repository</dt><dd>Private</dd></div>
+          </dl>
+        </article>
+
+        <!-- PR-2 -->
+        <article class="case" id="pr-2">
+          <div class="case-id">
+            <span class="num">PR-2</span>
+            <span class="status"><i class="dot"></i>In progress</span>
+          </div>
+          <div class="case-body">
+            <h3>Service CRM with an AI Receptionist</h3>
+            <p class="case-sub">For HVAC and pest control companies</p>
+            <div class="case-text">
+              <div>
+                <h4>Problem</h4>
+                <p>Home-service companies lose work when a call or text goes unanswered, and then run scheduling, dispatch and invoicing out of separate tools.</p>
+              </div>
+              <div>
+                <h4>What it does</h4>
+                <p>An AI voice and SMS receptionist answers customers, records leads and books appointments. A tenant-scoped web desk shows leads and appointments, a dispatch board that moves a job from New to Completed, and invoices with payment links. Each company sees only its own data.</p>
+              </div>
+              <div>
+                <h4>Where it stands</h4>
+                <p>The dashboard's sign-in page is live on Vercel and the app itself is gated. Payments run in Stripe test mode only. Production launch and measured results, such as speed to lead, are not published yet.</p>
+              </div>
+            </div>
+            <ul class="scope" aria-label="Built so far">
+              <li>Request queue with workers (BullMQ on Redis) behind a versioned HTTP API</li>
+              <li>Retrieval over a knowledge base in Postgres with pgvector</li>
+              <li>Claude behind a language-model provider interface</li>
+              <li>Row-level security per company in Postgres, with a cross-tenant isolation test suite</li>
+              <li>Call cap of three minutes with warm transfer and call-back fallback</li>
+              <li>Per-field encryption of customer contact data, idempotent bookings</li>
+              <li>Playwright end-to-end tests for sign-in, leads and booking, run in CI</li>
+              <li>Railway and Vercel deploy pipeline with staging, rollback and kill switches</li>
+            </ul>
+          </div>
+          <dl class="facts">
+            <div><dt>Status</dt><dd>In progress</dd></div>
+            <div><dt>Type</dt><dd>Multi-tenant SaaS with an AI agent</dd></div>
+            <div><dt>Stack</dt><dd class="chips"><span>Node.js</span><span>Fastify</span><span>BullMQ</span><span>Redis</span><span>PostgreSQL</span><span>pgvector</span><span>Next.js</span><span>Anthropic Claude</span><span>SignalWire</span><span>Stripe (test mode)</span></dd></div>
+            <div><dt>Demo data</dt><dd>Two sample companies, an HVAC firm and a pest-control firm</dd></div>
+            <div><dt>Dashboard</dt><dd>Sign-in page live on Vercel; sign-in required</dd></div>
+            <div><dt>Repository</dt><dd>Private</dd></div>
+          </dl>
+        </article>
+
+        <!-- PR-4 -->
+        <article class="case" id="pr-4">
+          <div class="case-id">
+            <span class="num">PR-4</span>
+            <span class="status"><i class="dot"></i>In progress</span>
+          </div>
+          <div class="case-body">
+            <h3>Shopify, Stripe and QuickBooks Sync</h3>
+            <p class="case-sub">E-commerce CRM integration</p>
+            <div class="case-text">
+              <div>
+                <h4>Scope</h4>
+                <p>An integration that keeps a store's Shopify orders, its Stripe payments and its QuickBooks books in step, feeding one CRM.</p>
+              </div>
+              <div>
+                <h4>What it has to show</h4>
+                <p>Webhooks, OAuth, data transformation between systems, monitoring of sync health, and recovery from failures with retries on a durable job queue.</p>
+              </div>
+              <div>
+                <h4>Where it stands</h4>
+                <p>At the discovery stage. There is no repository, design or code to show yet, and the stack has not been chosen.</p>
+              </div>
+            </div>
+          </div>
+          <dl class="facts">
+            <div><dt>Status</dt><dd>In progress, discovery</dd></div>
+            <div><dt>Type</dt><dd>E-commerce CRM integration</dd></div>
+            <div><dt>Systems</dt><dd class="chips"><span>Shopify</span><span>Stripe</span><span>QuickBooks</span></dd></div>
+            <div><dt>Stack</dt><dd>Not chosen yet</dd></div>
+            <div><dt>Repository</dt><dd>None yet</dd></div>
+          </dl>
+        </article>
+      </div>
+    </section>
+
+    <section id="earlier" class="section alt">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="kicker">Earlier work</p>
+          <h2>Earlier projects</h2>
+        </header>
+        <div class="earlier-grid">
+          <article class="earlier">
+            <div class="earlier-head">
+              <h3>AI Receptionist System</h3>
+              <span class="tag">AI · Backend</span>
+            </div>
+            <p>Built an AI-powered receptionist and chatbot system with failover, redundancy, and health checks to ensure zero missed calls for business operations.</p>
+            <div class="chips"><span>Python</span><span>FastAPI</span><span>LLM Integration</span></div>
+          </article>
+          <article class="earlier">
+            <div class="earlier-head">
+              <h3>Remote Coding Agent</h3>
+              <span class="tag">AI · Tools</span>
+            </div>
+            <p>Developing a remote coding agent starting with Telegram integration, using generate/refine/verify loops for more reliable code generation and iteration.</p>
+            <div class="chips"><span>Python</span><span>TypeScript</span><span>Ollama</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <section id="about" class="section">
-      <div class="container">
-        <h2>About</h2>
+      <div class="wrap">
+        <header class="section-head">
+          <p class="kicker">About</p>
+          <h2>About</h2>
+        </header>
         <div class="about-grid">
           <div class="about-text">
             <p>I'm a full-stack engineer focused on integrating AI into real software products. I work primarily with Python and TypeScript, and I enjoy building systems that are reliable, scalable, and useful.</p>
             <p>Currently exploring AI application engineering while continuing to ship practical projects. Based in Las Vegas.</p>
           </div>
-          <div class="about-highlights">
-            <div class="highlight">
-              <span class="number">Python</span>
-              <span class="label">& TypeScript</span>
-            </div>
-            <div class="highlight">
-              <span class="number">AI</span>
-              <span class="label">Systems & Apps</span>
-            </div>
-            <div class="highlight">
-              <span class="number">Full-Stack</span>
-              <span class="label">End to End</span>
-            </div>
-          </div>
+          <dl class="about-highlights">
+            <div><dt>Python</dt><dd>& TypeScript</dd></div>
+            <div><dt>AI</dt><dd>Systems & Apps</dd></div>
+            <div><dt>Full-Stack</dt><dd>End to End</dd></div>
+          </dl>
         </div>
       </div>
     </section>
 
     <section id="skills" class="section alt">
-      <div class="container">
-        <h2>Skills</h2>
+      <div class="wrap">
+        <header class="section-head">
+          <p class="kicker">Skills</p>
+          <h2>Skills</h2>
+        </header>
         <div class="skills-grid">
           <div class="skill-category">
             <h3>Languages</h3>
-            <ul>
-              <li>Python</li>
-              <li>TypeScript</li>
-              <li>JavaScript</li>
-            </ul>
+            <ul><li>Python</li><li>TypeScript</li><li>JavaScript</li></ul>
           </div>
           <div class="skill-category">
             <h3>Backend</h3>
-            <ul>
-              <li>FastAPI / Flask</li>
-              <li>Node.js</li>
-              <li>REST APIs</li>
-            </ul>
+            <ul><li>FastAPI / Flask</li><li>Node.js</li><li>REST APIs</li></ul>
           </div>
           <div class="skill-category">
             <h3>Frontend</h3>
-            <ul>
-              <li>React</li>
-              <li>HTML / CSS</li>
-              <li>Modern UI</li>
-            </ul>
+            <ul><li>React</li><li>HTML / CSS</li><li>Modern UI</li></ul>
           </div>
           <div class="skill-category">
             <h3>AI / Other</h3>
-            <ul>
-              <li>LLM Integration</li>
-              <li>Prompt Engineering</li>
-              <li>Git / GitHub</li>
-            </ul>
+            <ul><li>LLM Integration</li><li>Prompt Engineering</li><li>Git / GitHub</li></ul>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="projects" class="section">
-      <div class="container">
-        <h2>Projects</h2>
-        <div class="projects-grid">
-          <!-- Project 1 -->
-          <article class="project-card">
-            <div class="project-header">
-              <h3>AI Receptionist System</h3>
-              <span class="project-tag">AI · Backend</span>
-            </div>
-            <p>Built an AI-powered receptionist and chatbot system with failover, redundancy, and health checks to ensure zero missed calls for business operations.</p>
-            <div class="project-tech">
-              <span>Python</span>
-              <span>FastAPI</span>
-              <span>LLM Integration</span>
-            </div>
-            <div class="project-links">
-              <a href="#" class="link">View Project</a>
-              <a href="#" class="link">GitHub</a>
-            </div>
-          </article>
-
-          <!-- Project 2 -->
-          <article class="project-card">
-            <div class="project-header">
-              <h3>Remote Coding Agent</h3>
-              <span class="project-tag">AI · Tools</span>
-            </div>
-            <p>Developing a remote coding agent starting with Telegram integration, using generate/refine/verify loops for more reliable code generation and iteration.</p>
-            <div class="project-tech">
-              <span>Python</span>
-              <span>TypeScript</span>
-              <span>Ollama</span>
-            </div>
-            <div class="project-links">
-              <a href="#" class="link">View Project</a>
-              <a href="#" class="link">GitHub</a>
-            </div>
-          </article>
-
-          <!-- Project 3 -->
-          <article class="project-card">
-            <div class="project-header">
-              <h3>Placeholder Project</h3>
-              <span class="project-tag">Full-Stack</span>
-            </div>
-            <p>Replace this with one of your real projects. Describe the problem, what you built, and the impact.</p>
-            <div class="project-tech">
-              <span>Tech 1</span>
-              <span>Tech 2</span>
-              <span>Tech 3</span>
-            </div>
-            <div class="project-links">
-              <a href="#" class="link">View Project</a>
-              <a href="#" class="link">GitHub</a>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="experience" class="section alt">
-      <div class="container">
-        <h2>Experience</h2>
+    <section id="experience" class="section">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="kicker">Experience</p>
+          <h2>Experience</h2>
+        </header>
         <div class="timeline">
           <div class="timeline-item">
             <div class="timeline-date">2025 – Present</div>
@@ -188,20 +277,24 @@
       </div>
     </section>
 
-    <section id="contact" class="section">
-      <div class="container">
-        <h2>Contact</h2>
-        <p class="contact-intro">Open to opportunities in AI application engineering and full-stack roles. Let's talk.</p>
+    <section id="contact" class="section alt">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="kicker">Contact</p>
+          <h2>Contact</h2>
+          <p class="lede">Open to opportunities in AI application engineering and full-stack roles. Let's talk.</p>
+        </header>
+        <!-- TODO(Arnold): the three links below are still the template placeholders. Replace with real email, LinkedIn and GitHub before this goes to production. -->
         <div class="contact-links">
           <a href="mailto:your.email@example.com" class="contact-item">
             <span class="contact-label">Email</span>
             <span class="contact-value">your.email@example.com</span>
           </a>
-          <a href="https://linkedin.com/in/yourprofile" class="contact-item" target="_blank">
+          <a href="https://linkedin.com/in/yourprofile" class="contact-item" target="_blank" rel="noopener">
             <span class="contact-label">LinkedIn</span>
             <span class="contact-value">linkedin.com/in/yourprofile</span>
           </a>
-          <a href="https://github.com/yourusername" class="contact-item" target="_blank">
+          <a href="https://github.com/yourusername" class="contact-item" target="_blank" rel="noopener">
             <span class="contact-label">GitHub</span>
             <span class="contact-value">github.com/yourusername</span>
           </a>
@@ -211,11 +304,12 @@
   </main>
 
   <footer>
-    <div class="container">
+    <div class="wrap footer-row">
       <p>&copy; 2026 Arnold Morales. Built with intention.</p>
+      <a href="#top">Back to top</a>
     </div>
   </footer>
 
-  <script src="script.js"></script>
+  <script src="script.js"><\/script>
 </body>
 </html>

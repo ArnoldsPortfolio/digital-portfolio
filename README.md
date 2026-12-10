@@ -1,43 +1,17 @@
-# Digital Portfolio Template
+# Digital Portfolio
 
-A clean, modern, single-page portfolio template built for Arnold Morales.
+Static portfolio for Arnold Morales. No build step: open `index.html` in a browser, or serve the folder with any static server.
 
-## What's Included
+## Files
 
-- `index.html` — Main structure with all sections
-- `styles.css` — Dark theme, responsive design
-- `script.js` — Mobile menu and basic interactivity
+- `index.html`: all sections (hero, selected work, earlier work, about, skills, experience, contact)
+- `styles.css`: dark editorial theme, responsive down to phone width
+- `script.js`: mobile menu and active-section marker
 
-## Sections
+## Selected work
 
-1. **Hero** — Name, title, and call-to-action
-2. **About** — Short bio
-3. **Skills** — Grouped skill categories
-4. **Projects** — Project cards with tech tags and links
-5. **Experience** — Timeline style
-6. **Contact** — Email, LinkedIn, GitHub
+PR-1 (Restaurant Operations), PR-2 (Service CRM with an AI Receptionist) and PR-4 (Shopify, Stripe and QuickBooks sync) are each a case-study entry in `index.html` under `#work`. Each states its status. Copy only states what the repos and project documents support.
 
-## How to Customize
+## TODO before production
 
-1. Open `index.html`
-2. Replace placeholder text (email, LinkedIn, GitHub, project descriptions)
-3. Add or remove project cards as needed
-4. Update skills to match your actual stack
-5. Optionally add a real photo or project screenshots
-
-## How to Run Locally
-
-Just open `index.html` in any browser. No build step required.
-
-## How to Deploy
-
-- **GitHub Pages**: Push to a repo and enable Pages
-- **Netlify / Vercel**: Drag and drop the folder or connect a repo
-- **Any static host**: Upload the three files
-
-## Next Steps
-
-- Add real project links and descriptions
-- Replace contact placeholders
-- Optionally add a favicon and Open Graph meta tags
-- Consider adding a resume download button
+- Replace the placeholder email, LinkedIn and GitHub links in the Contact section.

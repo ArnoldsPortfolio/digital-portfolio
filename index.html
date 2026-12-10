@@ -17,6 +17,7 @@
       <a href="#top" class="logo" aria-label="Arnold Morales, top of page">AM</a>
       <ul class="nav-links" id="nav-links">
         <li><a href="#work">Work</a></li>
+        <li><a href="#systems">Systems</a></li>
         <li><a href="#earlier">Earlier</a></li>
         <li><a href="#about">About</a></li>
         <li><a href="#skills">Skills</a></li>
@@ -195,7 +196,43 @@
       </div>
     </section>
 
-    <section id="earlier" class="section alt">
+    <section id="systems" class="section alt">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="kicker">Systems</p>
+          <h2>System products</h2>
+        </header>
+        <div class="systems-grid">
+          <article class="system">
+            <h3>Tenant Workspace</h3>
+          </article>
+          <article class="system">
+            <h3>Live Board</h3>
+          </article>
+          <article class="system">
+            <h3>Grounded Agent</h3>
+          </article>
+          <article class="system">
+            <h3>Checkout Ledger</h3>
+            <p>Catalog, cart, checkout, stock holds and refunds that stay consistent: stock is reserved before payment is captured, and checkout and refunds carry an idempotency key.</p>
+            <div class="chips"><span>Python</span><span>FastAPI</span><span>Next.js</span><span>SQLite</span></div>
+          </article>
+          <article class="system">
+            <h3>Queue API</h3>
+            <p>Versioned HTTP API that accepts work and processes it through durable queues. A job moves to a dead-letter queue after three failures, and rate limits apply per API key.</p>
+            <div class="chips"><span>Python</span><span>FastAPI</span><span>Next.js</span><span>SQLite</span></div>
+          </article>
+          <article class="system">
+            <h3>Devkit CLI</h3>
+          </article>
+          <article class="system">
+            <h3>Failover Pulse</h3>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="earlier" class="section">
       <div class="wrap">
         <header class="section-head">
           <p class="kicker">Earlier work</p>
@@ -207,7 +244,8 @@
               <h3>AI Receptionist System</h3>
               <span class="tag">AI · Backend</span>
             </div>
-            <p>Built an AI-powered receptionist and chatbot system with failover, redundancy, and health checks to ensure zero missed calls for business operations.</p>
+            <!-- TODO: Arnold to supply capture percentage -->
+            <p>Built an AI-powered receptionist and chatbot system with failover, redundancy, and health checks to ensure <mark class="todo-ph">[XX]% of calls captured, guaranteed</mark> for business operations.</p>
             <div class="chips"><span>Python</span><span>FastAPI</span><span>LLM Integration</span></div>
           </article>
           <article class="earlier">
@@ -222,7 +260,7 @@
       </div>
     </section>
 
-    <section id="about" class="section">
+    <section id="about" class="section alt">
       <div class="wrap">
         <header class="section-head">
           <p class="kicker">About</p>
@@ -242,7 +280,7 @@
       </div>
     </section>
 
-    <section id="skills" class="section alt">
+    <section id="skills" class="section">
       <div class="wrap">
         <header class="section-head">
           <p class="kicker">Skills</p>
@@ -269,7 +307,7 @@
       </div>
     </section>
 
-    <section id="experience" class="section">
+    <section id="experience" class="section alt">
       <div class="wrap">
         <header class="section-head">
           <p class="kicker">Experience</p>
@@ -296,26 +334,21 @@
       </div>
     </section>
 
-    <section id="contact" class="section alt">
+    <section id="contact" class="section">
       <div class="wrap">
         <header class="section-head">
           <p class="kicker">Contact</p>
           <h2>Contact</h2>
           <p class="lede">Open to opportunities in AI application engineering and full-stack roles. Let's talk.</p>
         </header>
-        <!-- TODO(Arnold): the three links below are still the template placeholders. Replace with real email, LinkedIn and GitHub before this goes to production. -->
         <div class="contact-links">
-          <a href="mailto:your.email@example.com" class="contact-item">
+          <a href="mailto:arnold_morales@icloud.com" class="contact-item">
             <span class="contact-label">Email</span>
-            <span class="contact-value">your.email@example.com</span>
+            <span class="contact-value">arnold_morales@icloud.com</span>
           </a>
-          <a href="https://linkedin.com/in/yourprofile" class="contact-item" target="_blank" rel="noopener">
-            <span class="contact-label">LinkedIn</span>
-            <span class="contact-value">linkedin.com/in/yourprofile</span>
-          </a>
-          <a href="https://github.com/yourusername" class="contact-item" target="_blank" rel="noopener">
-            <span class="contact-label">GitHub</span>
-            <span class="contact-value">github.com/yourusername</span>
+          <a href="tel:+17022799544" class="contact-item">
+            <span class="contact-label">Phone</span>
+            <span class="contact-value">(702) 279-9544</span>
           </a>
         </div>
       </div>

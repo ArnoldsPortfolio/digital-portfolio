@@ -4,8 +4,8 @@ Static portfolio for Arnold Morales. No build step: open `index.html` in a brows
 
 ## Files
 
-- `index.html`: all sections (hero, selected work, earlier work, about, skills, experience, contact)
-- `styles.css`: dark editorial theme, responsive down to phone width
+- `index.html`: all sections (hero, selected work, systems, earlier work, about, skills, experience, contact)
+- `styles.css`: light editorial theme (white base, emerald and royal blue accents), responsive down to phone width
 - `script.js`: mobile menu and active-section marker
 
 ## Selected work
@@ -14,4 +14,5 @@ PR-1 (Restaurant Operations), PR-2 (Service CRM with an AI Receptionist) and PR-
 
 ## TODO before production
 
-- Replace the placeholder email, LinkedIn and GitHub links in the Contact section.
+<!-- TODO: Arnold to supply capture percentage -->
+- Earlier projects, AI Receptionist System: replace the placeholder with the guaranteed capture percentage.

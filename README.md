@@ -11,8 +11,3 @@ Static portfolio for Arnold Morales. No build step: open `index.html` in a brows
 ## Selected work
 
 PR-1 (Restaurant Operations), PR-2 (Service CRM with an AI Receptionist) and PR-4 (Shopify, Stripe and QuickBooks sync) are each a case-study entry in `index.html` under `#work`. Each states its status. Copy only states what the repos and project documents support.
-
-## TODO before production
-
-<!-- TODO: Arnold to supply capture percentage -->
-- Earlier projects, AI Receptionist System: replace the placeholder with the guaranteed capture percentage.
